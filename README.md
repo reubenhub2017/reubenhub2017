@@ -53,7 +53,7 @@ Developed a responsive single-page professional website using HTML and CSS, host
 
 ## Education
 
-- **MBA, Project Management** — Southern Connecticut State University, 2023
+- **MBA, Project Management** — Southern Connecticut State University, 2024
 - **BS, Computer Science** — University of Connecticut, 2020
 
 ## Honors & Achievements
